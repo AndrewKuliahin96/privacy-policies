@@ -20,8 +20,9 @@ The full detail is in the [privacy policy](HABIT_GARDEN_PRIVACY_POLICY.md).
 
 ## I am moving to a new phone. How do I bring my garden?
 
-**Settings → Export** writes everything to a single file and hands it to the
-share sheet. Send it to yourself however you like, then on the new phone use
+**Settings → Export** writes your garden to a single file and hands it to the
+share sheet. The app's settings and the habits you have dug up are not in it.
+Send it to yourself however you like, then on the new phone use
 **Settings → Import** and pick that file. This is the way that always works,
 including from Android to iPhone and back.
 
@@ -70,6 +71,22 @@ Three things to check, in this order:
 
 There is also a case where it is silent on purpose: the reminder is skipped on
 days when everything is already done. A nudge about a finished garden is noise.
+
+## My reminder arrived late
+
+On Android the system chooses the exact moment and may hold a reminder back to
+save battery, especially when the phone has been idle for a while.
+
+From version 1.9.0, on Android 12 and later, you can ask for more precise
+timing: with reminders on, turn on **Settings → More precise reminders**. If
+Android has not allowed it yet, its own **Alarms & reminders** page opens, and
+you decide there. This is optional. Without it reminders keep working in the
+ordinary way, and you can take the access back at any time: the app always
+keeps an ordinary reminder in reserve. If you allow the access again, precise
+timing comes back by itself.
+
+Even with it on, a reminder may not arrive at the exact minute. Battery saving
+and some phone makers' own settings can still delay it or stop it.
 
 ## A habit disappeared
 

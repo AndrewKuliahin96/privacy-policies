@@ -1,6 +1,6 @@
 # Privacy Policy — Habits Garden
 
-**Last updated: 6 November 2026**
+**Last updated: 23 December 2026**
 
 ## In short
 
@@ -17,11 +17,15 @@ device's own backup, if you have that turned on.
 - a timer you start: how long it has left, and nothing about what you did
 - which days you marked done, which you took as rest, and which you left
 - when a habit was in the greenhouse, and habits you dug up, for thirty days
-- your settings: theme, garden palette, calendar style, whether the garden bed
-  shows and the flowers sway, week start, language, reminder time and quiet
-  week
-- on iPhone and iPad, a short summary for the home-screen widget: for today and
-  the next two weeks, the names, flowers and states of up to three habits
+- your settings: theme, garden palette, the calendar's style, flower size, how
+  Today is ordered, whether the garden bed and the four-week summary show and
+  the flowers sway, week start, language, whether reminders are on and at what
+  time, and quiet week. Version 1.9.0 adds the style, text size, the calendar's
+  colours, how the awards are laid out and, on Android, whether you asked for
+  more precise reminders
+- a short summary for the app's widget: for today and the next two weeks, the
+  names, flowers and states of up to three habits, and the whole day's totals,
+  such as how many habits are done
 - after an import, a copy of the garden it replaced, so that the import can be
   undone once
 - up to seven dates on which the app was opened, and whether it has already
@@ -45,9 +49,22 @@ network connection, so the app cannot send your garden anywhere — not by our
 decision, and not by our mistake. The iOS build opens no network connection
 either, though iOS has no equivalent permission to point at as proof.
 
-The Android build requests exactly three permissions, all of them for
-reminders: `POST_NOTIFICATIONS` to show it, `RECEIVE_BOOT_COMPLETED` to
-put the reminder back after the phone restarts, and `VIBRATE`.
+The Android build asks for only these permissions. They are for reminders, and
+one of them also refreshes the home-screen widget:
+
+- `POST_NOTIFICATIONS`, to show a reminder
+- `RECEIVE_BOOT_COMPLETED`, to put reminders back after the phone restarts; the
+  widget, if you added one, refreshes then too
+- `VIBRATE`, so that a reminder can vibrate
+- from version 1.9.0, `SCHEDULE_EXACT_ALARM`, only for the optional setting
+  **More precise reminders** on Android 12 and later. That setting is off until
+  you turn it on, even if Android already allows the access;
+  [Notifications](#notifications) says what it changes
+
+One more entry, `com.habitgarden.habit_garden.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`,
+is not a permission over your device at all. The AndroidX library declares it
+in the app's own name so that messages between parts of the app cannot come
+from another developer's app.
 
 ## Your device's own backup
 
@@ -59,8 +76,9 @@ lets it, so that your garden can come with you to a new phone:
   one of those backups or directly from the old one.
 - **Android:** the system backup to your Google account includes the app's
   data when it is turned on, and so does the system's transfer to a new phone.
-  The one thing left out is the app's queue of upcoming reminders, which it
-  rebuilds after a restore.
+  Two things are left out: the app's queue of upcoming reminders and the
+  widget's summary. The app makes both again when you first open it after a
+  restore; until then no reminder comes.
 
 That copy is made by the operating system, not by the app. It is held by
 Apple or Google under your account and under their privacy policies
@@ -81,12 +99,33 @@ lets you choose apps, leave Habits Garden out of it.
 ## Notifications
 
 If you turn on the daily reminder, or give a habit a reminder of its own, the
-app schedules local notifications on your device at the times you choose. They
+app schedules local notifications on your device for the times you choose. They
 are generated on the device. No push
 service is involved and no reminder passes through any server.
 
 The reminder is skipped on days when everything is already done, which the app
 works out on the device from the garden itself.
+
+On Android the system chooses the exact moment, so a reminder can arrive later
+than the time you set, especially when the phone has been idle. From version
+1.9.0, on Android 12 and later, **Settings → More precise reminders** can reduce
+that delay. The setting appears while reminders are on. It is optional, off by
+default, and works only while Android lets the app use **Alarms & reminders**;
+if Android has not allowed that yet, turning the setting on opens the system
+page where you decide.
+
+- **Without it**, reminders keep working in the ordinary way.
+- **With it**, the app also keeps an ordinary reminder in reserve for each
+  precise one. The first to arrive is shown and the other is cancelled. If you
+  take the access away later, the ordinary one stays; if you allow it again,
+  precise timing comes back by itself, because the app remembers your choice.
+- **Neither way promises the exact minute.** Battery saving and some phone
+  makers' own settings can still delay a reminder or stop it.
+
+This access is only about timing. It tells the app nothing new about you, and
+using it sends nothing to us or to anyone else. Your choice is kept with the
+app's other settings. Your device's own backup includes it if the backup is
+turned on; a file you export does not include it.
 
 ## Export and import
 
@@ -166,7 +205,12 @@ deletes all of it: the device's own backup and transfer had always carried the
 garden, deliberately, and the app now says so instead of promising otherwise.
 The same day it started naming the buttons that open other apps (they arrived
 in version 1.1.0) and gave a direct contact address. On 16 October 2026 it
-added the Settings link to this page, which arrives in version 1.2.0.
+added the Settings link to this page, which arrives in version 1.2.0. On
+23 December 2026 it added the optional Android permission for more precise
+reminders, which arrives in version 1.9.0. It also completed the lists of
+settings and of Android permission entries, and corrected what it says about
+the widget: on Android, too, the app keeps a summary for it, and leaves that
+summary out of the backup.
 
 ## Contact
 
