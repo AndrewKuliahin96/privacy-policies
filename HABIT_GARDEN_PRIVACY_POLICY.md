@@ -23,9 +23,10 @@ device's own backup, if you have that turned on.
   time, and quiet week. Version 1.9.0 adds the style, text size, the calendar's
   colours, how the awards are laid out and, on Android, whether you asked for
   more precise reminders
-- a short summary for the app's widget: for today and the next two weeks, the
-  names, flowers and states of up to three habits, and the whole day's totals,
-  such as how many habits are done
+- a short summary for the app's widget: for each day from today to two weeks
+  ahead, the names, flowers and states of up to three habits and that day's
+  totals, such as how many habits are done. On Android it also notes the phone's
+  time zone
 - after an import, a copy of the garden it replaced, so that the import can be
   undone once
 - up to seven dates on which the app was opened, and whether it has already
@@ -78,7 +79,9 @@ lets it, so that your garden can come with you to a new phone:
   data when it is turned on, and so does the system's transfer to a new phone.
   Two things are left out: the app's queue of upcoming reminders and the
   widget's summary. The app makes both again when you first open it after a
-  restore; until then no reminder comes.
+  restore; until then no reminder comes. If the new phone does not yet allow the
+  app's notifications, reminders turn themselves off, and you can turn them on
+  again in Settings.
 
 That copy is made by the operating system, not by the app. It is held by
 Apple or Google under your account and under their privacy policies
@@ -207,7 +210,7 @@ The same day it started naming the buttons that open other apps (they arrived
 in version 1.1.0) and gave a direct contact address. On 16 October 2026 it
 added the Settings link to this page, which arrives in version 1.2.0. On
 23 December 2026 it added the optional Android permission for more precise
-reminders, which arrives in version 1.9.0. It also completed the lists of
+reminders, which arrives in version 1.9.0. It also updated the lists of
 settings and of Android permission entries, and corrected what it says about
 the widget: on Android, too, the app keeps a summary for it, and leaves that
 summary out of the backup.

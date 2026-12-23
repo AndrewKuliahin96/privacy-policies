@@ -21,10 +21,10 @@ The full detail is in the [privacy policy](HABIT_GARDEN_PRIVACY_POLICY.md).
 ## I am moving to a new phone. How do I bring my garden?
 
 **Settings → Export** writes your garden to a single file and hands it to the
-share sheet. The app's settings and the habits you have dug up are not in it.
-Send it to yourself however you like, then on the new phone use
-**Settings → Import** and pick that file. This is the way that always works,
-including from Android to iPhone and back.
+share sheet. The app's settings are not in it, and a habit you have dug up does
+not come back from it. Send it to yourself however you like, then on the new
+phone use **Settings → Import** and pick that file. This is the way that always
+works, including from Android to iPhone and back.
 
 If you move with your phone's own transfer, or set the new phone up from a
 backup of the old one, your garden may already be there when you open the app.
