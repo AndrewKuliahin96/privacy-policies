@@ -16,6 +16,9 @@ If your phone's own backup is turned on — iCloud or a computer backup on iPhon
 and iPad, the Google backup on Android — it includes the app's data too. That
 copy is made and held by Apple or Google under your account, not by us.
 
+On iPhone and iPad, from version 1.9.0, a habit you link with Lahidno also keeps
+its leaves in a small file that Lahidno can read.
+
 The full detail is in the [privacy policy](HABIT_GARDEN_PRIVACY_POLICY.md).
 
 ## I am moving to a new phone. How do I bring my garden?
@@ -91,8 +94,9 @@ and some phone makers' own settings can still delay it or stop it.
 ## A habit disappeared
 
 Two possibilities. If you put it in the **greenhouse** it is paused, not gone:
-from version 1.5.0 it is listed under **Garden → Herbarium**, where it opens and
-can be brought back. If you **dug it up**, it is listed there too for thirty days,
+from version 1.5.0 it is listed under **Garden → Herbarium** (with the Lahidno
+style, from version 1.9.0, under **Habits → Herbarium**), where it opens and can
+be brought back. If you **dug it up**, it is listed there too for thirty days,
 with an Undo button, after which it is removed for good.
 
 ## Why is there no sync between my devices?
