@@ -1,6 +1,6 @@
 # Privacy Policy — Habits Garden
 
-**Last updated: 23 December 2026**
+**Last updated: 24 December 2026**
 
 ## In short
 
@@ -27,6 +27,13 @@ device's own backup, if you have that turned on.
   ahead, the names, flowers and states of up to three habits and that day's
   totals, such as how many habits are done. On Android it also notes the phone's
   time zone
+- from version 1.9.0, a random identifier of your garden and, when one is
+  needed, of each habit. They are made on the device and say nothing about you;
+  after you import a file made in version 1.9.0 or later, they keep the same leaf
+  from being given twice
+- if a habit is linked with Lahidno (the link is made on iPhone or iPad, from
+  version 1.9.0), that choice and the leaves the habit has earned; they stay here
+  after you turn the link off
 - after an import, a copy of the garden it replaced, so that the import can be
   undone once
 - up to seven dates on which the app was opened, and whether it has already
@@ -40,7 +47,8 @@ private support directory. Settings live in Android's `SharedPreferences` or
 iOS's `UserDefaults`. Both locations are sandboxed by the operating system: no
 other app can read them, and neither is visible in the Files app or through a
 USB connection. The widget's summary sits in a container that only this app and
-its own widget can open; the widget reads nothing else. There is no account, no sign-up and no sync, because there is
+its own widget can open; the widget reads nothing else. If you use leaves for
+Lahidno, their file is described [below](#leaves-for-lahidno). There is no account, no sign-up and no sync, because there is
 no server for any of those to talk to.
 
 On Android this is checkable rather than merely claimed: the build has **no
@@ -137,7 +145,10 @@ the system share sheet. From that point the file goes wherever you send it —
 a messaging app, a cloud drive, your own computer — and this policy no longer
 covers it, because it is no longer in the app's hands. The app has no
 destination of its own and no default: it cannot send the file anywhere you did
-not choose.
+not choose. From version 1.9.0 the file also holds the random identifiers of the
+garden and its habits, whether each habit is linked with Lahidno and how many
+marks make a leaf, and any leaves already given. It does not hold the app's
+settings.
 
 **Settings → Import** reads a file you pick through the system file picker and
 replaces the current garden with it. The app sees only the file you select.
@@ -145,9 +156,47 @@ Before replacing anything it keeps a private copy of the current garden, on the
 device, so that **Undo last import** can bring it back once. That copy goes when
 you use it or when you import again.
 
+If you import a file from a different garden, made in version 1.9.0 or later,
+that garden's leaves replace the ones kept in the app. The file Lahidno reads
+follows only when a habit in the new garden is linked and that garden has a leaf;
+until then it keeps the old leaves. A file made before version 1.9.0 does not say
+which garden it came from, so after importing it the leaves already in the app
+stay.
+
 Neither feature needs a storage permission on Android: both go through the
 system's own pickers, which hand the app a single file rather than access to
 your device.
+
+## Leaves for Lahidno
+
+From version 1.9.0, a habit can give leaves to the tree in Lahidno, another app
+of ours, if Lahidno is installed on the same iPhone (or on an iPad, where it runs
+as an iPhone app). This is off by default, and you turn it on for each habit
+separately. Days you marked before that count too, and importing a file in which
+a habit was linked brings its link back.
+
+Once a linked habit has earned a leaf, Habits Garden keeps a small file that
+Lahidno can read. For each leaf it holds the name and icon the habit had when the
+leaf was given, how many done marks the leaf took, the first and last day of
+those marks, the leaf's number, and identifiers of the garden and the habit:
+random ones, and the habit's number in the app. It also says when it was last
+written.
+
+Only these two apps can open the folder it is in. Habits Garden does not send the
+file anywhere, but your device's own backup can include it. Lahidno reads the
+file only after you also turn on “Habits from Habits Garden” in Lahidno, under
+Settings → Modules; it then copies the leaves into its own data and keeps them.
+They then go wherever Lahidno's data goes: your device's own backup, the backup
+copies Lahidno makes, its exports, the folder outside the app if you chose one
+there and, if you turned on sharing, your other devices.
+[Lahidno's policy](LAHIDNO_PRIVACY_POLICY.md) covers its copies, its exports and
+that folder.
+
+Turning the link off stops new leaves; the leaves already given stay in the file.
+The switch is shown only while Lahidno is installed, so turn the link off before
+you delete Lahidno. If you delete Lahidno with a link still on, Habits Garden goes
+on adding leaves to the file; to stop that, install Lahidno again and turn the
+link off. If you delete Habits Garden and keep Lahidno, the file can stay with it.
 
 ## Buttons that open other apps
 
@@ -169,14 +218,19 @@ them:
 
 Nobody through the app — not the developer, not any third party. The only
 copies outside the app and its widget are the ones described here: your device's
-own backup, and any file you export yourself.
+own backup, the leaves you chose to give to Lahidno, and any file you export
+yourself.
 
 ## Deleting your data
 
 A habit you dig up is kept for 30 days so it can be restored from the Herbarium,
 hidden from the garden, then removed permanently. If you import a file during
 those days, the copy kept for undoing that import can still hold the habit until
-that copy goes. Deleting the app removes everything it stored on the device.
+that copy goes. If the habit gave leaves to Lahidno, the name, icon and days
+recorded in those leaves stay in the app, in the file Lahidno reads, in files you
+export and, once Lahidno has read them, in Lahidno's own data. Deleting Habits
+Garden removes everything it stored on the device, except the leaves file while
+Lahidno is still installed; the copy inside Lahidno stays.
 
 A copy can remain in your device's own backup until that backup is replaced
 or you delete it there, and restoring it can bring the garden back — on
@@ -213,7 +267,8 @@ added the Settings link to this page, which arrives in version 1.2.0. On
 reminders, which arrives in version 1.9.0. It also updated the lists of
 settings and of Android permission entries, and corrected what it says about
 the widget: on Android, too, the app keeps a summary for it, and leaves that
-summary out of the backup.
+summary out of the backup. On 24 December 2026 it described the leaves a habit
+can give to Lahidno, and the random identifiers behind them, from version 1.9.0.
 
 ## Contact
 

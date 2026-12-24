@@ -1,6 +1,6 @@
 # Lahidno — Privacy Policy
 
-*Effective: 22 November 2026*
+*Effective: 24 December 2026*
 
 Lahidno is a planner that works on your device. This policy explains what
 happens to what you write in it.
@@ -21,6 +21,12 @@ happens to what you write in it.
 - If you type a name for the app to call you by, it is stored the same way and
   goes wherever your other data goes: into backup copies, exports and the folder
   you choose. It is optional and can be erased in Settings at any time.
+- If you connect Habits Garden, our habit app (the “Habits from Habits Garden”
+  switch in Settings → Modules, on iPhone and iPad), Lahidno reads the leaves it
+  keeps for Lahidno on the same device: the habit's name and icon, how many marks
+  each leaf took, their first and last day, the leaf's number, and random
+  identifiers of the garden and the habit. Lahidno stores a copy with your other
+  data, and the copy stays if you disconnect or delete Habits Garden.
 - The app keeps automatic backup copies as files in its own folder on the same
   device.
 - When you export your data, the app writes a file into its folder; what
@@ -69,7 +75,7 @@ kulagin.andrew38@gmail.com — for any question about this policy or the app.
 
 # Лагідно — політика приватності
 
-*Чинна з: 22 листопада 2026*
+*Чинна з: 24 грудня 2026*
 
 Лагідно — планівник, який працює на вашому пристрої. Тут сказано, що
 відбувається з тим, що ви в нього записуєте.
@@ -87,6 +93,17 @@ kulagin.andrew38@gmail.com — for any question about this policy or the app.
 
 - Усе, що ви вносите (справи, нотатки, цілі, сфери життя і зроблене),
   зберігається в базі на вашому пристрої, у власному сховищі застосунку.
+- Якщо ви впишете ім'я, яким застосунок має до вас звертатися, воно зберігається
+  так само й потрапляє туди ж, куди й інші ваші дані: у резервні копії, експорт і
+  вибрану вами теку. Воно необов'язкове, стерти його можна в «Налаштуваннях»
+  будь-коли.
+- Якщо ви під'єднаєте Habits Garden, наш застосунок звичок (перемикач «Звички з
+  Habits Garden» у «Налаштуваннях» → «Модулі», на iPhone та iPad), Лагідно читає
+  листки, які той тримає для нього на цьому ж пристрої: назву й значок звички,
+  кількість відміток на кожен листок, їхній перший і останній день, номер листка
+  й випадкові ідентифікатори саду та звички. Лагідно зберігає копію разом з
+  іншими вашими даними, і вона лишається, якщо від'єднати або видалити Habits
+  Garden.
 - Застосунок робить автоматичні резервні копії — файли в його теці на тому
   самому пристрої.
 - Коли ви вивантажуєте дані, застосунок кладе файл у свою теку; що з ним буде
